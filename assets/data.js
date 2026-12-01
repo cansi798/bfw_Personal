@@ -7,7 +7,8 @@ window.KURS = {
  "copy": "© 2026 Waybuild Akademie, Waybuild UG (haftungsbeschränkt). Alle Rechte vorbehalten.",
  "kursfiles": {
   "trainer": "kurs/quiz-trainer.html",
-  "gesamt": "kurs/gesamtskript.pdf"
+  "gesamt": "kurs/gesamtskript.pdf",
+  "personen": "kurs/wer-ist-wer.pdf"
  },
  "days": [
   {

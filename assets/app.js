@@ -136,7 +136,7 @@
       ziele.forEach(function (z) { h += '<a href="#/tag/' + d.nr + '" data-ziel="' + z[0] + '">' + z[1] + "</a>"; });
       h += "</div></details></li>";
     });
-    h += '</ol><div class="nav-kurs"><a href="spiel/index.html" target="_blank" rel="noopener">Spiel Nordstern Leben</a><a href="' + K.kursfiles.trainer + '" target="_blank" rel="noopener">Quiz-Trainer</a><a href="' + K.kursfiles.gesamt + '" target="_blank" rel="noopener">Gesamtskript</a></div></nav>';
+    h += '</ol><div class="nav-kurs"><a href="spiel/index.html" target="_blank" rel="noopener">Spiel Nordstern Leben</a><a href="' + K.kursfiles.trainer + '" target="_blank" rel="noopener">Quiz-Trainer</a><a href="' + K.kursfiles.gesamt + '" target="_blank" rel="noopener">Gesamtskript</a><a href="' + K.kursfiles.personen + '" target="_blank" rel="noopener">Wer ist wer</a></div></nav>';
     return h;
   }
   function rahmen(aktiv, inhalt) {
@@ -208,6 +208,7 @@
     h += '<h2 class="abschnitt-titel">Für den ganzen Kurs</h2><div class="kursmaterial">' +
       '<div class="spalte">' + eintrag("kurs-trainer", "trainer", K.kursfiles.trainer, "Quiz-Trainer und Probeklausur", "Alle Fragen aller Tage üben, Probeklausur mit 30 Fragen") + "</div>" +
       '<div class="spalte">' + eintrag("kurs-gesamt", "skript", K.kursfiles.gesamt, "Gesamtskript aller Tage", "Alle Skripte in einer PDF mit Glossar") + "</div>" +
+      '<div class="spalte">' + eintrag("kurs-personen", "skript", K.kursfiles.personen, "Wer ist wer bei Nordstern", "Organigramm und alle Personen mit Position, als PDF") + "</div>" +
       '<div class="spalte">' + eintrag("kurs-spiel", "trainer", "spiel/index.html", "Spiel Nordstern Leben", "Eine offene Welt zu jedem Tag") + "</div></div>";
     app.innerHTML = rahmen(0, h);
   }
@@ -241,6 +242,7 @@
       (next ? '<a class="btn btn-leise" href="#/tag/' + next.nr + '">Tag ' + next.nr + "</a>" : "") + "</nav>";
     h += '<div class="tagkopf"><div class="gross">Tag ' + d.nr + '</div><div><h1>' + esc(d.title) + "</h1><p>" + esc(d.weekday) + ", " + esc(d.date) +
       (d.klausur ? ", Klausurtag" : "") + "</p></div></div>";
+    h += '<a class="werist" href="' + K.kursfiles.personen + '" target="_blank" rel="noopener"><b>Wer ist wer bei Nordstern?</b> Organigramm und alle Personen aus den Unterlagen (PDF)</a>';
 
     if (d.ziele.length) {
       h += '<details class="ziele"><summary>Das lernen Sie heute</summary><ul>' + d.ziele.map(function (z) { return "<li>" + esc(z) + "</li>"; }).join("") +

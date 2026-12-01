@@ -232,5 +232,10 @@ body.nav-zu .seitennav{visibility:hidden;padding:0;border:0}
 .spielwelt .symbol{background:#e7f5ee;color:#1f6b4f}
 .st{color:#d99a00;letter-spacing:1px;white-space:nowrap}
 .spielinfo{padding:12px 20px;color:var(--grau);font-size:.86rem}
-.kursmaterial{grid-template-columns:repeat(3,1fr)}
+.kursmaterial{grid-template-columns:repeat(2,1fr)}
 @media (max-width:860px){.kursmaterial{grid-template-columns:1fr}}
+
+/* Wer ist wer */
+.werist{display:block;margin:6px 0 18px;padding:10px 14px;border:1.5px solid #c9a227;background:#fff8e1;border-radius:12px;color:#5a4300;text-decoration:none;font-size:.95rem}
+.werist b{color:#7a5a00;margin-right:6px}
+.werist:hover{background:#fff1c4}
